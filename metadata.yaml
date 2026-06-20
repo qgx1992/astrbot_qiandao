@@ -1,0 +1,13 @@
+name: astrbot_qiandao
+author: qgx1992
+desc: QQ群签到积分系统，每日签到随机获得积分，积分商城兑换CDK
+short_desc: 签到积分 + 积分商城
+version: 1.0.0
+display_name: 群签到积分
+repo: https://github.com/qgx1992/astrbot_qiandao
+support_platforms:
+  - aiocqhttp
+  - qq_official
+  - qq_official_webhook
+  - satori
+astrbot_version: ">=4.16,<5"

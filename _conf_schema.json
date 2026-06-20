@@ -1,0 +1,59 @@
+{
+  "group_whitelist": {
+    "description": "群白名单",
+    "type": "list",
+    "hint": "只有白名单中的群会启用本插件的全部功能；留空表示所有群生效。",
+    "default": [],
+    "items": {
+      "type": "string"
+    }
+  },
+  "sign_points_min": {
+    "description": "签到最小积分",
+    "type": "int",
+    "hint": "每日签到随机获得积分的下限。",
+    "default": 1
+  },
+  "sign_points_max": {
+    "description": "签到最大积分",
+    "type": "int",
+    "hint": "每日签到随机获得积分的上限。",
+    "default": 10
+  },
+  "daily_reset_time": {
+    "description": "每日重置时间",
+    "type": "string",
+    "hint": "每日签到日期切换时间，格式 HH:MM，例如 00:00 或 05:00。",
+    "default": "00:00"
+  },
+  "chat_reward_enabled": {
+    "description": "开启聊天随机积分奖励",
+    "type": "bool",
+    "hint": "关闭后群聊消息不再随机触发积分奖励。",
+    "default": true
+  },
+  "chat_reward_probability": {
+    "description": "聊天奖励触发概率",
+    "type": "float",
+    "hint": "每条消息触发奖励的概率，范围 0.0 ~ 1.0，例如 0.10 表示 10%。",
+    "default": 0.10
+  },
+  "chat_reward_min": {
+    "description": "聊天奖励最小积分",
+    "type": "int",
+    "hint": "随机触发时获得积分的最小值。",
+    "default": 1
+  },
+  "chat_reward_max": {
+    "description": "聊天奖励最大积分",
+    "type": "int",
+    "hint": "随机触发时获得积分的最大值。",
+    "default": 5
+  },
+  "chat_reward_cooldown": {
+    "description": "聊天奖励冷却时间（秒）",
+    "type": "int",
+    "hint": "同一用户两次奖励之间的最短间隔，防止刷分。",
+    "default": 10
+  }
+}
